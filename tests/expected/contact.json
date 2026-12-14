@@ -1,0 +1,552 @@
+{
+ "meta": {
+  "source": "원본(.venv, 태그 legacy-start)이 실제로 낸 출력",
+  "python": "3.10.22",
+  "django": "4.0.10",
+  "wagtail": "2.16.3",
+  "now": [
+   2026,
+   12,
+   14,
+   12,
+   0
+  ]
+ },
+ "rows": [
+  {
+   "id": "T-CONTACT-001-FUNC-001",
+   "case": "/contact-us/",
+   "kind": "normal",
+   "request": {
+    "path": "/contact-us/"
+   },
+   "response": {
+    "status": 200,
+    "lines": [
+     "Wagtail demo bakery Contact Us",
+     "The Wagtail Bakery",
+     "Toggle navigation",
+     "Breads",
+     "Locations",
+     "Blog",
+     "Gallery",
+     "Contact Us",
+     "About",
+     "Home",
+     "Contact Us",
+     "Contact Us",
+     "We'd love to hear from you! Drop us a line to let us know what you liked or didn't like about your recent store visit, or if you have comments or questions about this site.",
+     "This form is for demo purposes only - email goes nowhere. Developers: Edit the \"To Address\" field in the Form object in the Wagtail admin, and see the Email notes in the project readme to make your instance send live email.",
+     "Subject",
+     "*",
+     "Your Name",
+     "*",
+     "Your Email",
+     "*",
+     "Purpose",
+     "*",
+     "Comment",
+     "Question",
+     "Feedback",
+     "Body",
+     "*",
+     "What's on your mind?",
+     "Copyright",
+     "The Wagtail Bakery",
+     ", 2019. All rights reserved.",
+     "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+    ]
+   }
+  },
+  {
+   "id": "T-CONTACT-002-FUNC-001",
+   "case": "Comment",
+   "kind": "normal",
+   "request": {
+    "path": "/contact-us/",
+    "method": "POST",
+    "data": {
+     "subject": "Hello",
+     "your_name": "Jeff",
+     "your_email": "a@b.co",
+     "purpose": "Comment",
+     "body": "Test"
+    },
+    "measure": [
+     "form_submissions"
+    ]
+   },
+   "response": {
+    "status": 200,
+    "lines": [
+     "Wagtail demo bakery Contact Us",
+     "The Wagtail Bakery",
+     "Toggle navigation",
+     "Breads",
+     "Locations",
+     "Blog",
+     "Gallery",
+     "Contact Us",
+     "About",
+     "Home",
+     "Contact Us",
+     "Contact Us",
+     "Thanks!",
+     "We've received your message and will get back to you shortly.",
+     "Copyright",
+     "The Wagtail Bakery",
+     ", 2019. All rights reserved.",
+     "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+    ],
+    "effects": {
+     "form_submissions": 1
+    }
+   }
+  },
+  {
+   "id": "T-CONTACT-002-FUNC-001",
+   "case": "Question",
+   "kind": "normal",
+   "request": {
+    "path": "/contact-us/",
+    "method": "POST",
+    "data": {
+     "subject": "Hello",
+     "your_name": "Jeff",
+     "your_email": "a@b.co",
+     "purpose": "Question",
+     "body": "Test"
+    },
+    "measure": [
+     "form_submissions"
+    ]
+   },
+   "response": {
+    "status": 200,
+    "lines": [
+     "Wagtail demo bakery Contact Us",
+     "The Wagtail Bakery",
+     "Toggle navigation",
+     "Breads",
+     "Locations",
+     "Blog",
+     "Gallery",
+     "Contact Us",
+     "About",
+     "Home",
+     "Contact Us",
+     "Contact Us",
+     "Thanks!",
+     "We've received your message and will get back to you shortly.",
+     "Copyright",
+     "The Wagtail Bakery",
+     ", 2019. All rights reserved.",
+     "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+    ],
+    "effects": {
+     "form_submissions": 1
+    }
+   }
+  },
+  {
+   "id": "T-CONTACT-002-FUNC-001",
+   "case": "Feedback",
+   "kind": "normal",
+   "request": {
+    "path": "/contact-us/",
+    "method": "POST",
+    "data": {
+     "subject": "Hello",
+     "your_name": "Jeff",
+     "your_email": "a@b.co",
+     "purpose": "Feedback",
+     "body": "Test"
+    },
+    "measure": [
+     "form_submissions"
+    ]
+   },
+   "response": {
+    "status": 200,
+    "lines": [
+     "Wagtail demo bakery Contact Us",
+     "The Wagtail Bakery",
+     "Toggle navigation",
+     "Breads",
+     "Locations",
+     "Blog",
+     "Gallery",
+     "Contact Us",
+     "About",
+     "Home",
+     "Contact Us",
+     "Contact Us",
+     "Thanks!",
+     "We've received your message and will get back to you shortly.",
+     "Copyright",
+     "The Wagtail Bakery",
+     ", 2019. All rights reserved.",
+     "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+    ],
+    "effects": {
+     "form_submissions": 1
+    }
+   }
+  },
+  {
+   "id": "T-CONTACT-003-FUNC-001",
+   "case": "subject 누락",
+   "kind": "missing",
+   "request": {
+    "path": "/contact-us/",
+    "method": "POST",
+    "data": {
+     "your_name": "Jeff",
+     "your_email": "a@b.co",
+     "purpose": "Question",
+     "body": "Test"
+    },
+    "measure": [
+     "form_submissions"
+    ]
+   },
+   "response": {
+    "status": 200,
+    "lines": [
+     "Wagtail demo bakery Contact Us",
+     "The Wagtail Bakery",
+     "Toggle navigation",
+     "Breads",
+     "Locations",
+     "Blog",
+     "Gallery",
+     "Contact Us",
+     "About",
+     "Home",
+     "Contact Us",
+     "Contact Us",
+     "We'd love to hear from you! Drop us a line to let us know what you liked or didn't like about your recent store visit, or if you have comments or questions about this site.",
+     "This form is for demo purposes only - email goes nowhere. Developers: Edit the \"To Address\" field in the Form object in the Wagtail admin, and see the Email notes in the project readme to make your instance send live email.",
+     "This field is required.",
+     "Subject",
+     "*",
+     "Your Name",
+     "*",
+     "Your Email",
+     "*",
+     "Purpose",
+     "*",
+     "Comment",
+     "Question",
+     "Feedback",
+     "Body",
+     "*",
+     "Test",
+     "What's on your mind?",
+     "Copyright",
+     "The Wagtail Bakery",
+     ", 2019. All rights reserved.",
+     "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+    ],
+    "effects": {
+     "form_submissions": 0
+    }
+   }
+  },
+  {
+   "id": "T-CONTACT-003-FUNC-001",
+   "case": "your_name 누락",
+   "kind": "missing",
+   "request": {
+    "path": "/contact-us/",
+    "method": "POST",
+    "data": {
+     "subject": "Hello",
+     "your_email": "a@b.co",
+     "purpose": "Question",
+     "body": "Test"
+    },
+    "measure": [
+     "form_submissions"
+    ]
+   },
+   "response": {
+    "status": 200,
+    "lines": [
+     "Wagtail demo bakery Contact Us",
+     "The Wagtail Bakery",
+     "Toggle navigation",
+     "Breads",
+     "Locations",
+     "Blog",
+     "Gallery",
+     "Contact Us",
+     "About",
+     "Home",
+     "Contact Us",
+     "Contact Us",
+     "We'd love to hear from you! Drop us a line to let us know what you liked or didn't like about your recent store visit, or if you have comments or questions about this site.",
+     "This form is for demo purposes only - email goes nowhere. Developers: Edit the \"To Address\" field in the Form object in the Wagtail admin, and see the Email notes in the project readme to make your instance send live email.",
+     "Subject",
+     "*",
+     "Your Name",
+     "*",
+     "Your Email",
+     "*",
+     "Purpose",
+     "*",
+     "Comment",
+     "Question",
+     "Feedback",
+     "Body",
+     "*",
+     "Test",
+     "What's on your mind?",
+     "Copyright",
+     "The Wagtail Bakery",
+     ", 2019. All rights reserved.",
+     "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+    ],
+    "effects": {
+     "form_submissions": 0
+    }
+   }
+  },
+  {
+   "id": "T-CONTACT-003-FUNC-001",
+   "case": "your_email 누락",
+   "kind": "missing",
+   "request": {
+    "path": "/contact-us/",
+    "method": "POST",
+    "data": {
+     "subject": "Hello",
+     "your_name": "Jeff",
+     "purpose": "Question",
+     "body": "Test"
+    },
+    "measure": [
+     "form_submissions"
+    ]
+   },
+   "response": {
+    "status": 200,
+    "lines": [
+     "Wagtail demo bakery Contact Us",
+     "The Wagtail Bakery",
+     "Toggle navigation",
+     "Breads",
+     "Locations",
+     "Blog",
+     "Gallery",
+     "Contact Us",
+     "About",
+     "Home",
+     "Contact Us",
+     "Contact Us",
+     "We'd love to hear from you! Drop us a line to let us know what you liked or didn't like about your recent store visit, or if you have comments or questions about this site.",
+     "This form is for demo purposes only - email goes nowhere. Developers: Edit the \"To Address\" field in the Form object in the Wagtail admin, and see the Email notes in the project readme to make your instance send live email.",
+     "Subject",
+     "*",
+     "Your Name",
+     "*",
+     "Your Email",
+     "*",
+     "Purpose",
+     "*",
+     "Comment",
+     "Question",
+     "Feedback",
+     "Body",
+     "*",
+     "Test",
+     "What's on your mind?",
+     "Copyright",
+     "The Wagtail Bakery",
+     ", 2019. All rights reserved.",
+     "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+    ],
+    "effects": {
+     "form_submissions": 0
+    }
+   }
+  },
+  {
+   "id": "T-CONTACT-003-FUNC-001",
+   "case": "purpose 누락",
+   "kind": "missing",
+   "request": {
+    "path": "/contact-us/",
+    "method": "POST",
+    "data": {
+     "subject": "Hello",
+     "your_name": "Jeff",
+     "your_email": "a@b.co",
+     "body": "Test"
+    },
+    "measure": [
+     "form_submissions"
+    ]
+   },
+   "response": {
+    "status": 200,
+    "lines": [
+     "Wagtail demo bakery Contact Us",
+     "The Wagtail Bakery",
+     "Toggle navigation",
+     "Breads",
+     "Locations",
+     "Blog",
+     "Gallery",
+     "Contact Us",
+     "About",
+     "Home",
+     "Contact Us",
+     "Contact Us",
+     "We'd love to hear from you! Drop us a line to let us know what you liked or didn't like about your recent store visit, or if you have comments or questions about this site.",
+     "This form is for demo purposes only - email goes nowhere. Developers: Edit the \"To Address\" field in the Form object in the Wagtail admin, and see the Email notes in the project readme to make your instance send live email.",
+     "Subject",
+     "*",
+     "Your Name",
+     "*",
+     "Your Email",
+     "*",
+     "Purpose",
+     "*",
+     "Comment",
+     "Question",
+     "Feedback",
+     "Body",
+     "*",
+     "Test",
+     "What's on your mind?",
+     "Copyright",
+     "The Wagtail Bakery",
+     ", 2019. All rights reserved.",
+     "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+    ],
+    "effects": {
+     "form_submissions": 0
+    }
+   }
+  },
+  {
+   "id": "T-CONTACT-003-FUNC-001",
+   "case": "body 누락",
+   "kind": "missing",
+   "request": {
+    "path": "/contact-us/",
+    "method": "POST",
+    "data": {
+     "subject": "Hello",
+     "your_name": "Jeff",
+     "your_email": "a@b.co",
+     "purpose": "Question"
+    },
+    "measure": [
+     "form_submissions"
+    ]
+   },
+   "response": {
+    "status": 200,
+    "lines": [
+     "Wagtail demo bakery Contact Us",
+     "The Wagtail Bakery",
+     "Toggle navigation",
+     "Breads",
+     "Locations",
+     "Blog",
+     "Gallery",
+     "Contact Us",
+     "About",
+     "Home",
+     "Contact Us",
+     "Contact Us",
+     "We'd love to hear from you! Drop us a line to let us know what you liked or didn't like about your recent store visit, or if you have comments or questions about this site.",
+     "This form is for demo purposes only - email goes nowhere. Developers: Edit the \"To Address\" field in the Form object in the Wagtail admin, and see the Email notes in the project readme to make your instance send live email.",
+     "Subject",
+     "*",
+     "Your Name",
+     "*",
+     "Your Email",
+     "*",
+     "Purpose",
+     "*",
+     "Comment",
+     "Question",
+     "Feedback",
+     "Body",
+     "*",
+     "What's on your mind?",
+     "Copyright",
+     "The Wagtail Bakery",
+     ", 2019. All rights reserved.",
+     "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+    ],
+    "effects": {
+     "form_submissions": 0
+    }
+   }
+  },
+  {
+   "id": "T-CONTACT-003-FUNC-001",
+   "case": "이메일 형식",
+   "kind": "abnormal",
+   "request": {
+    "path": "/contact-us/",
+    "method": "POST",
+    "data": {
+     "subject": "Hello",
+     "your_name": "Jeff",
+     "your_email": "not-an-email",
+     "purpose": "Question",
+     "body": "Test"
+    },
+    "measure": [
+     "form_submissions"
+    ]
+   },
+   "response": {
+    "status": 200,
+    "lines": [
+     "Wagtail demo bakery Contact Us",
+     "The Wagtail Bakery",
+     "Toggle navigation",
+     "Breads",
+     "Locations",
+     "Blog",
+     "Gallery",
+     "Contact Us",
+     "About",
+     "Home",
+     "Contact Us",
+     "Contact Us",
+     "We'd love to hear from you! Drop us a line to let us know what you liked or didn't like about your recent store visit, or if you have comments or questions about this site.",
+     "This form is for demo purposes only - email goes nowhere. Developers: Edit the \"To Address\" field in the Form object in the Wagtail admin, and see the Email notes in the project readme to make your instance send live email.",
+     "Subject",
+     "*",
+     "Your Name",
+     "*",
+     "Your Email",
+     "*",
+     "Purpose",
+     "*",
+     "Comment",
+     "Question",
+     "Feedback",
+     "Body",
+     "*",
+     "Test",
+     "What's on your mind?",
+     "Copyright",
+     "The Wagtail Bakery",
+     ", 2019. All rights reserved.",
+     "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+    ],
+    "effects": {
+     "form_submissions": 0
+    }
+   }
+  }
+ ]
+}

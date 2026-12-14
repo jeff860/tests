@@ -1,0 +1,73 @@
+{
+ "meta": {
+  "source": "원본(.venv, 태그 legacy-start)이 실제로 낸 출력",
+  "python": "3.10.22",
+  "django": "4.0.10",
+  "wagtail": "2.16.3",
+  "now": [
+   2026,
+   12,
+   14,
+   12,
+   0
+  ]
+ },
+ "rows": [
+  {
+   "id": "T-DATA-001-FUNC-001",
+   "case": "page_counts",
+   "kind": "normal",
+   "request": {
+    "state": "page_counts"
+   },
+   "response": {
+    "state": {
+     "total": 31,
+     "by_type": {
+      "blogindexpage": 1,
+      "blogpage": 6,
+      "breadpage": 11,
+      "breadsindexpage": 1,
+      "formpage": 1,
+      "gallerypage": 1,
+      "homepage": 1,
+      "locationpage": 6,
+      "locationsindexpage": 1,
+      "page": 1,
+      "standardpage": 1
+     }
+    }
+   }
+  },
+  {
+   "id": "T-DATA-002-FUNC-001",
+   "case": "image_count",
+   "kind": "normal",
+   "request": {
+    "state": "image_count"
+   },
+   "response": {
+    "state": {
+     "images": 37
+    }
+   }
+  },
+  {
+   "id": "T-DATA-002-FUNC-001",
+   "case": "sites",
+   "kind": "normal",
+   "request": {
+    "state": "sites"
+   },
+   "response": {
+    "state": [
+     {
+      "hostname": "127.0.0.1",
+      "port": 8000,
+      "is_default_site": true
+     }
+    ]
+   }
+  }
+ ]
+}

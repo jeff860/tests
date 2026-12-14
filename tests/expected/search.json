@@ -1,0 +1,647 @@
+{
+ "meta": {
+  "source": "원본(.venv, 태그 legacy-start)이 실제로 낸 출력",
+  "python": "3.10.22",
+  "django": "4.0.10",
+  "wagtail": "2.16.3",
+  "now": [
+   2026,
+   12,
+   14,
+   12,
+   0
+  ]
+ },
+ "rows": [
+  {
+   "id": "T-SEARCH-001-FUNC-001",
+   "case": "bread",
+   "kind": "normal",
+   "request": {
+    "path": "/search/?q=bread"
+   },
+   "response": {
+    "status": 200,
+    "lines": [
+     "Wagtail demo bakery",
+     "The Wagtail Bakery",
+     "Toggle navigation",
+     "Breads",
+     "Locations",
+     "Blog",
+     "Gallery",
+     "Contact Us",
+     "About",
+     "Search results",
+     "You searched for “bread”",
+     "Bread",
+     "Bagel",
+     "Bread",
+     "Black bread",
+     "Blog post:",
+     "Bread and Circuses",
+     "Blog post:",
+     "The Great Icelandic Baking Show",
+     "Blog post:",
+     "The Joy of (Baking) Soda",
+     "Blog post:",
+     "The Greatest Thing Since Sliced Bread",
+     "Copyright",
+     "The Wagtail Bakery",
+     ", 2019. All rights reserved.",
+     "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+    ]
+   }
+  },
+  {
+   "id": "T-SEARCH-001-FUNC-001",
+   "case": "baking",
+   "kind": "normal",
+   "request": {
+    "path": "/search/?q=baking"
+   },
+   "response": {
+    "status": 200,
+    "lines": [
+     "Wagtail demo bakery",
+     "The Wagtail Bakery",
+     "Toggle navigation",
+     "Breads",
+     "Locations",
+     "Blog",
+     "Gallery",
+     "Contact Us",
+     "About",
+     "Search results",
+     "You searched for “baking”",
+     "Bread",
+     "Bammy",
+     "Blog post:",
+     "Tracking Wild Yeast",
+     "Blog post:",
+     "Bread and Circuses",
+     "Blog post:",
+     "The Great Icelandic Baking Show",
+     "Blog post:",
+     "The Joy of (Baking) Soda",
+     "Copyright",
+     "The Wagtail Bakery",
+     ", 2019. All rights reserved.",
+     "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+    ]
+   }
+  },
+  {
+   "id": "T-SEARCH-001-FUNC-001",
+   "case": "yeast",
+   "kind": "normal",
+   "request": {
+    "path": "/search/?q=yeast"
+   },
+   "response": {
+    "status": 200,
+    "lines": [
+     "Wagtail demo bakery",
+     "The Wagtail Bakery",
+     "Toggle navigation",
+     "Breads",
+     "Locations",
+     "Blog",
+     "Gallery",
+     "Contact Us",
+     "About",
+     "Search results",
+     "You searched for “yeast”",
+     "Blog post:",
+     "Tracking Wild Yeast",
+     "Copyright",
+     "The Wagtail Bakery",
+     ", 2019. All rights reserved.",
+     "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+    ]
+   }
+  },
+  {
+   "id": "T-SEARCH-001-FUNC-001",
+   "case": "bagel",
+   "kind": "normal",
+   "request": {
+    "path": "/search/?q=bagel"
+   },
+   "response": {
+    "status": 200,
+    "lines": [
+     "Wagtail demo bakery",
+     "The Wagtail Bakery",
+     "Toggle navigation",
+     "Breads",
+     "Locations",
+     "Blog",
+     "Gallery",
+     "Contact Us",
+     "About",
+     "Search results",
+     "You searched for “bagel”",
+     "Bread",
+     "Bagel",
+     "Copyright",
+     "The Wagtail Bakery",
+     ", 2019. All rights reserved.",
+     "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+    ]
+   }
+  },
+  {
+   "id": "T-SEARCH-001-FUNC-001",
+   "case": "reykjavik",
+   "kind": "normal",
+   "request": {
+    "path": "/search/?q=reykjavik"
+   },
+   "response": {
+    "status": 200,
+    "lines": [
+     "Wagtail demo bakery",
+     "The Wagtail Bakery",
+     "Toggle navigation",
+     "Breads",
+     "Locations",
+     "Blog",
+     "Gallery",
+     "Contact Us",
+     "About",
+     "Search results",
+     "You searched for “reykjavik”",
+     "Location:",
+     "Reykjavik",
+     "Copyright",
+     "The Wagtail Bakery",
+     ", 2019. All rights reserved.",
+     "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+    ]
+   }
+  },
+  {
+   "id": "T-SEARCH-001-FUNC-001",
+   "case": "cake",
+   "kind": "normal",
+   "request": {
+    "path": "/search/?q=cake"
+   },
+   "response": {
+    "status": 200,
+    "lines": [
+     "Wagtail demo bakery",
+     "The Wagtail Bakery",
+     "Toggle navigation",
+     "Breads",
+     "Locations",
+     "Blog",
+     "Gallery",
+     "Contact Us",
+     "About",
+     "Search results",
+     "You searched for “cake”",
+     "Location:",
+     "Hof",
+     "Location:",
+     "Reykjavik",
+     "Location:",
+     "Vik",
+     "Location:",
+     "Selfoss",
+     "Location:",
+     "Höfn",
+     "Location:",
+     "Akranes",
+     "Blog post:",
+     "The Greatest Thing Since Sliced Bread",
+     "Blog post:",
+     "Desserts with Benefits",
+     "Copyright",
+     "The Wagtail Bakery",
+     ", 2019. All rights reserved.",
+     "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+    ]
+   }
+  },
+  {
+   "id": "T-SEARCH-001-FUNC-001",
+   "case": "tiramisu",
+   "kind": "normal",
+   "request": {
+    "path": "/search/?q=tiramisu"
+   },
+   "response": {
+    "status": 200,
+    "lines": [
+     "Wagtail demo bakery",
+     "The Wagtail Bakery",
+     "Toggle navigation",
+     "Breads",
+     "Locations",
+     "Blog",
+     "Gallery",
+     "Contact Us",
+     "About",
+     "Search results",
+     "You searched for “tiramisu”",
+     "Location:",
+     "Hof",
+     "Location:",
+     "Reykjavik",
+     "Location:",
+     "Vik",
+     "Location:",
+     "Selfoss",
+     "Location:",
+     "Höfn",
+     "Location:",
+     "Akranes",
+     "Copyright",
+     "The Wagtail Bakery",
+     ", 2019. All rights reserved.",
+     "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+    ]
+   }
+  },
+  {
+   "id": "T-SEARCH-001-FUNC-001",
+   "case": "a",
+   "kind": "normal",
+   "request": {
+    "path": "/search/?q=a"
+   },
+   "response": {
+    "status": 200,
+    "lines": [
+     "Wagtail demo bakery",
+     "The Wagtail Bakery",
+     "Toggle navigation",
+     "Breads",
+     "Locations",
+     "Blog",
+     "Gallery",
+     "Contact Us",
+     "About",
+     "Search results",
+     "You searched for “a”",
+     "Blog post:",
+     "Tracking Wild Yeast",
+     "Blog post:",
+     "Bread and Circuses",
+     "Blog post:",
+     "The Great Icelandic Baking Show",
+     "Blog post:",
+     "The Greatest Thing Since Sliced Bread",
+     "Blog post:",
+     "Desserts with Benefits",
+     "Copyright",
+     "The Wagtail Bakery",
+     ", 2019. All rights reserved.",
+     "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+    ]
+   }
+  },
+  {
+   "id": "T-SEARCH-001-FUNC-001",
+   "case": "bread page=2",
+   "kind": "boundary",
+   "request": {
+    "path": "/search/?q=bread&page=2"
+   },
+   "response": {
+    "status": 200,
+    "lines": [
+     "Wagtail demo bakery",
+     "The Wagtail Bakery",
+     "Toggle navigation",
+     "Breads",
+     "Locations",
+     "Blog",
+     "Gallery",
+     "Contact Us",
+     "About",
+     "Search results",
+     "You searched for “bread”",
+     "Bread",
+     "Bagel",
+     "Bread",
+     "Black bread",
+     "Blog post:",
+     "Bread and Circuses",
+     "Blog post:",
+     "The Great Icelandic Baking Show",
+     "Blog post:",
+     "The Joy of (Baking) Soda",
+     "Blog post:",
+     "The Greatest Thing Since Sliced Bread",
+     "Copyright",
+     "The Wagtail Bakery",
+     ", 2019. All rights reserved.",
+     "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+    ]
+   }
+  },
+  {
+   "id": "T-SEARCH-001-FUNC-001",
+   "case": "bread page=abc",
+   "kind": "abnormal",
+   "request": {
+    "path": "/search/?q=bread&page=abc"
+   },
+   "response": {
+    "status": 200,
+    "lines": [
+     "Wagtail demo bakery",
+     "The Wagtail Bakery",
+     "Toggle navigation",
+     "Breads",
+     "Locations",
+     "Blog",
+     "Gallery",
+     "Contact Us",
+     "About",
+     "Search results",
+     "You searched for “bread”",
+     "Bread",
+     "Bagel",
+     "Bread",
+     "Black bread",
+     "Blog post:",
+     "Bread and Circuses",
+     "Blog post:",
+     "The Great Icelandic Baking Show",
+     "Blog post:",
+     "The Joy of (Baking) Soda",
+     "Blog post:",
+     "The Greatest Thing Since Sliced Bread",
+     "Copyright",
+     "The Wagtail Bakery",
+     ", 2019. All rights reserved.",
+     "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+    ]
+   }
+  },
+  {
+   "id": "T-SEARCH-001-FUNC-001",
+   "case": "pagination 글 10개 page=1",
+   "kind": "boundary",
+   "request": {
+    "path": "/search/?q=pagination&page=1",
+    "setup": {
+     "search_pagination_posts": {
+      "count": 10
+     }
+    }
+   },
+   "response": {
+    "status": 200,
+    "lines": [
+     "Wagtail demo bakery",
+     "The Wagtail Bakery",
+     "Toggle navigation",
+     "Breads",
+     "Locations",
+     "Blog",
+     "Gallery",
+     "Contact Us",
+     "About",
+     "Search results",
+     "You searched for “pagination”",
+     "Blog post:",
+     "Pagination probe 00",
+     "Blog post:",
+     "Pagination probe 01",
+     "Blog post:",
+     "Pagination probe 02",
+     "Blog post:",
+     "Pagination probe 03",
+     "Blog post:",
+     "Pagination probe 04",
+     "Blog post:",
+     "Pagination probe 05",
+     "Blog post:",
+     "Pagination probe 06",
+     "Blog post:",
+     "Pagination probe 07",
+     "Blog post:",
+     "Pagination probe 08",
+     "Blog post:",
+     "Pagination probe 09",
+     "Copyright",
+     "The Wagtail Bakery",
+     ", 2019. All rights reserved.",
+     "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+    ]
+   }
+  },
+  {
+   "id": "T-SEARCH-001-FUNC-001",
+   "case": "pagination 글 11개 page=1",
+   "kind": "boundary",
+   "request": {
+    "path": "/search/?q=pagination&page=1",
+    "setup": {
+     "search_pagination_posts": {
+      "count": 11
+     }
+    }
+   },
+   "response": {
+    "status": 200,
+    "lines": [
+     "Wagtail demo bakery",
+     "The Wagtail Bakery",
+     "Toggle navigation",
+     "Breads",
+     "Locations",
+     "Blog",
+     "Gallery",
+     "Contact Us",
+     "About",
+     "Search results",
+     "You searched for “pagination”",
+     "Blog post:",
+     "Pagination probe 00",
+     "Blog post:",
+     "Pagination probe 01",
+     "Blog post:",
+     "Pagination probe 02",
+     "Blog post:",
+     "Pagination probe 03",
+     "Blog post:",
+     "Pagination probe 04",
+     "Blog post:",
+     "Pagination probe 05",
+     "Blog post:",
+     "Pagination probe 06",
+     "Blog post:",
+     "Pagination probe 07",
+     "Blog post:",
+     "Pagination probe 08",
+     "Blog post:",
+     "Pagination probe 09",
+     "Copyright",
+     "The Wagtail Bakery",
+     ", 2019. All rights reserved.",
+     "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+    ]
+   }
+  },
+  {
+   "id": "T-SEARCH-001-FUNC-001",
+   "case": "pagination 글 11개 page=2",
+   "kind": "boundary",
+   "request": {
+    "path": "/search/?q=pagination&page=2",
+    "setup": {
+     "search_pagination_posts": {
+      "count": 11
+     }
+    }
+   },
+   "response": {
+    "status": 200,
+    "lines": [
+     "Wagtail demo bakery",
+     "The Wagtail Bakery",
+     "Toggle navigation",
+     "Breads",
+     "Locations",
+     "Blog",
+     "Gallery",
+     "Contact Us",
+     "About",
+     "Search results",
+     "You searched for “pagination”",
+     "Blog post:",
+     "Pagination probe 10",
+     "Copyright",
+     "The Wagtail Bakery",
+     ", 2019. All rights reserved.",
+     "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+    ]
+   }
+  },
+  {
+   "id": "T-SEARCH-001-FUNC-001",
+   "case": "pagination 글 11개 page=3",
+   "kind": "boundary",
+   "request": {
+    "path": "/search/?q=pagination&page=3",
+    "setup": {
+     "search_pagination_posts": {
+      "count": 11
+     }
+    }
+   },
+   "response": {
+    "status": 200,
+    "lines": [
+     "Wagtail demo bakery",
+     "The Wagtail Bakery",
+     "Toggle navigation",
+     "Breads",
+     "Locations",
+     "Blog",
+     "Gallery",
+     "Contact Us",
+     "About",
+     "Search results",
+     "You searched for “pagination”",
+     "Blog post:",
+     "Pagination probe 10",
+     "Copyright",
+     "The Wagtail Bakery",
+     ", 2019. All rights reserved.",
+     "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+    ]
+   }
+  },
+  {
+   "id": "T-SEARCH-002-FUNC-001",
+   "case": "zzzz",
+   "kind": "abnormal",
+   "request": {
+    "path": "/search/?q=zzzzqqq"
+   },
+   "response": {
+    "status": 200,
+    "lines": [
+     "Wagtail demo bakery",
+     "The Wagtail Bakery",
+     "Toggle navigation",
+     "Breads",
+     "Locations",
+     "Blog",
+     "Gallery",
+     "Contact Us",
+     "About",
+     "Search results",
+     "No results found",
+     "Copyright",
+     "The Wagtail Bakery",
+     ", 2019. All rights reserved.",
+     "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+    ]
+   }
+  },
+  {
+   "id": "T-SEARCH-003-FUNC-001",
+   "case": "빈 검색어",
+   "kind": "missing",
+   "request": {
+    "path": "/search/"
+   },
+   "response": {
+    "status": 200,
+    "lines": [
+     "Wagtail demo bakery",
+     "The Wagtail Bakery",
+     "Toggle navigation",
+     "Breads",
+     "Locations",
+     "Blog",
+     "Gallery",
+     "Contact Us",
+     "About",
+     "Search results",
+     "You didn’t search for anything!",
+     "Copyright",
+     "The Wagtail Bakery",
+     ", 2019. All rights reserved.",
+     "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+    ]
+   }
+  },
+  {
+   "id": "T-SEARCH-003-FUNC-001",
+   "case": "q=",
+   "kind": "missing",
+   "request": {
+    "path": "/search/?q="
+   },
+   "response": {
+    "status": 200,
+    "lines": [
+     "Wagtail demo bakery",
+     "The Wagtail Bakery",
+     "Toggle navigation",
+     "Breads",
+     "Locations",
+     "Blog",
+     "Gallery",
+     "Contact Us",
+     "About",
+     "Search results",
+     "You didn’t search for anything!",
+     "Copyright",
+     "The Wagtail Bakery",
+     ", 2019. All rights reserved.",
+     "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+    ]
+   }
+  }
+ ]
+}

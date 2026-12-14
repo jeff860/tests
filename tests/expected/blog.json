@@ -1,0 +1,489 @@
+{
+ "meta": {
+  "source": "원본(.venv, 태그 legacy-start)이 실제로 낸 출력",
+  "python": "3.10.22",
+  "django": "4.0.10",
+  "wagtail": "2.16.3",
+  "now": [
+   2026,
+   12,
+   14,
+   12,
+   0
+  ]
+ },
+ "rows": [
+  {
+   "id": "T-BLOG-001-FUNC-001",
+   "case": "/blog/",
+   "kind": "normal",
+   "request": {
+    "path": "/blog/"
+   },
+   "response": {
+    "status": 200,
+    "lines": [
+     "Wagtail demo bakery Wagtail Bakeries Blog",
+     "The Wagtail Bakery",
+     "Toggle navigation",
+     "Breads",
+     "Locations",
+     "Blog",
+     "Gallery",
+     "Contact Us",
+     "About",
+     "Home",
+     "Blog",
+     "Blog",
+     "Welcome to our blog",
+     "baking",
+     "dessert",
+     "fermentation",
+     "fire",
+     "grain",
+     "sandwich",
+     "soda",
+     "yeast",
+     "The Great Icelandic Baking Show",
+     "Nordic bread culture has existed in Denmark, Finland, Norway, and Sweden from prehistoric time through …",
+     "March 21, 2019 by Lightnin' Hopkins",
+     "Desserts with Benefits",
+     "A Boston cream pie is a yellow butter cake that is filled with custard or …",
+     "Feb. 24, 2019 by Olivia Ava",
+     "Bread and Circuses",
+     "Baking is a method of cooking food that uses prolonged dry heat, normally in an …",
+     "Feb. 14, 2019 by Olivia Ava",
+     "The Joy of (Baking) Soda",
+     "During the early years of European settlement of the Americas, settlers and some groups of …",
+     "Feb. 8, 2019 by Lightnin' Hopkins, Roberta Johnson",
+     "The Greatest Thing Since Sliced Bread",
+     "Sandwich bread (also referred to as sandwich loaf) is bread that is prepared specifically to …",
+     "Feb. 2, 2019 by Roberta Johnson, Lightnin' Hopkins",
+     "Tracking Wild Yeast",
+     "Yeasts, with their single-celled growth habit, can be contrasted with molds, which grow hyphae. Fungal …",
+     "Jan. 12, 2019 by Roberta Johnson",
+     "Copyright",
+     "The Wagtail Bakery",
+     ", 2019. All rights reserved.",
+     "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+    ]
+   }
+  },
+  {
+   "id": "T-BLOG-002-FUNC-001",
+   "case": "tags",
+   "kind": "normal",
+   "request": {
+    "path": "/blog/"
+   },
+   "response": {
+    "status": 200,
+    "lines_in_order": [
+     "baking",
+     "dessert",
+     "fermentation",
+     "fire",
+     "grain",
+     "sandwich",
+     "soda",
+     "yeast"
+    ]
+   }
+  },
+  {
+   "id": "T-BLOG-003-FUNC-001",
+   "case": "baking",
+   "kind": "normal",
+   "request": {
+    "path": "/blog/tags/baking/"
+   },
+   "response": {
+    "status": 200,
+    "lines": [
+     "Wagtail demo bakery",
+     "The Wagtail Bakery",
+     "Toggle navigation",
+     "Breads",
+     "Locations",
+     "Blog",
+     "Gallery",
+     "Contact Us",
+     "About",
+     "Viewing all blog posts by",
+     "baking",
+     "The Greatest Thing Since Sliced Bread",
+     "Sandwich bread (also referred to as sandwich loaf) is bread that is prepared specifically to …",
+     "Feb. 2, 2019 by Roberta Johnson, Lightnin' Hopkins",
+     "Copyright",
+     "The Wagtail Bakery",
+     ", 2019. All rights reserved.",
+     "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+    ]
+   }
+  },
+  {
+   "id": "T-BLOG-003-FUNC-001",
+   "case": "dessert",
+   "kind": "normal",
+   "request": {
+    "path": "/blog/tags/dessert/"
+   },
+   "response": {
+    "status": 200,
+    "lines": [
+     "Wagtail demo bakery",
+     "The Wagtail Bakery",
+     "Toggle navigation",
+     "Breads",
+     "Locations",
+     "Blog",
+     "Gallery",
+     "Contact Us",
+     "About",
+     "Viewing all blog posts by",
+     "dessert",
+     "Desserts with Benefits",
+     "A Boston cream pie is a yellow butter cake that is filled with custard or …",
+     "Feb. 24, 2019 by Olivia Ava",
+     "Copyright",
+     "The Wagtail Bakery",
+     ", 2019. All rights reserved.",
+     "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+    ]
+   }
+  },
+  {
+   "id": "T-BLOG-003-FUNC-001",
+   "case": "fermentation",
+   "kind": "normal",
+   "request": {
+    "path": "/blog/tags/fermentation/"
+   },
+   "response": {
+    "status": 200,
+    "lines": [
+     "Wagtail demo bakery",
+     "The Wagtail Bakery",
+     "Toggle navigation",
+     "Breads",
+     "Locations",
+     "Blog",
+     "Gallery",
+     "Contact Us",
+     "About",
+     "Viewing all blog posts by",
+     "fermentation",
+     "Tracking Wild Yeast",
+     "Yeasts, with their single-celled growth habit, can be contrasted with molds, which grow hyphae. Fungal …",
+     "Jan. 12, 2019 by Roberta Johnson",
+     "The Great Icelandic Baking Show",
+     "Nordic bread culture has existed in Denmark, Finland, Norway, and Sweden from prehistoric time through …",
+     "March 21, 2019 by Lightnin' Hopkins",
+     "Copyright",
+     "The Wagtail Bakery",
+     ", 2019. All rights reserved.",
+     "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+    ]
+   }
+  },
+  {
+   "id": "T-BLOG-003-FUNC-001",
+   "case": "fire",
+   "kind": "normal",
+   "request": {
+    "path": "/blog/tags/fire/"
+   },
+   "response": {
+    "status": 200,
+    "lines": [
+     "Wagtail demo bakery",
+     "The Wagtail Bakery",
+     "Toggle navigation",
+     "Breads",
+     "Locations",
+     "Blog",
+     "Gallery",
+     "Contact Us",
+     "About",
+     "Viewing all blog posts by",
+     "fire",
+     "Bread and Circuses",
+     "Baking is a method of cooking food that uses prolonged dry heat, normally in an …",
+     "Feb. 14, 2019 by Olivia Ava",
+     "Copyright",
+     "The Wagtail Bakery",
+     ", 2019. All rights reserved.",
+     "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+    ]
+   }
+  },
+  {
+   "id": "T-BLOG-003-FUNC-001",
+   "case": "grain",
+   "kind": "normal",
+   "request": {
+    "path": "/blog/tags/grain/"
+   },
+   "response": {
+    "status": 200,
+    "lines": [
+     "Wagtail demo bakery",
+     "The Wagtail Bakery",
+     "Toggle navigation",
+     "Breads",
+     "Locations",
+     "Blog",
+     "Gallery",
+     "Contact Us",
+     "About",
+     "Viewing all blog posts by",
+     "grain",
+     "The Great Icelandic Baking Show",
+     "Nordic bread culture has existed in Denmark, Finland, Norway, and Sweden from prehistoric time through …",
+     "March 21, 2019 by Lightnin' Hopkins",
+     "The Joy of (Baking) Soda",
+     "During the early years of European settlement of the Americas, settlers and some groups of …",
+     "Feb. 8, 2019 by Lightnin' Hopkins, Roberta Johnson",
+     "Copyright",
+     "The Wagtail Bakery",
+     ", 2019. All rights reserved.",
+     "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+    ]
+   }
+  },
+  {
+   "id": "T-BLOG-003-FUNC-001",
+   "case": "sandwich",
+   "kind": "normal",
+   "request": {
+    "path": "/blog/tags/sandwich/"
+   },
+   "response": {
+    "status": 200,
+    "lines": [
+     "Wagtail demo bakery",
+     "The Wagtail Bakery",
+     "Toggle navigation",
+     "Breads",
+     "Locations",
+     "Blog",
+     "Gallery",
+     "Contact Us",
+     "About",
+     "Viewing all blog posts by",
+     "sandwich",
+     "The Greatest Thing Since Sliced Bread",
+     "Sandwich bread (also referred to as sandwich loaf) is bread that is prepared specifically to …",
+     "Feb. 2, 2019 by Roberta Johnson, Lightnin' Hopkins",
+     "Copyright",
+     "The Wagtail Bakery",
+     ", 2019. All rights reserved.",
+     "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+    ]
+   }
+  },
+  {
+   "id": "T-BLOG-003-FUNC-001",
+   "case": "soda",
+   "kind": "normal",
+   "request": {
+    "path": "/blog/tags/soda/"
+   },
+   "response": {
+    "status": 200,
+    "lines": [
+     "Wagtail demo bakery",
+     "The Wagtail Bakery",
+     "Toggle navigation",
+     "Breads",
+     "Locations",
+     "Blog",
+     "Gallery",
+     "Contact Us",
+     "About",
+     "Viewing all blog posts by",
+     "soda",
+     "The Joy of (Baking) Soda",
+     "During the early years of European settlement of the Americas, settlers and some groups of …",
+     "Feb. 8, 2019 by Lightnin' Hopkins, Roberta Johnson",
+     "Copyright",
+     "The Wagtail Bakery",
+     ", 2019. All rights reserved.",
+     "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+    ]
+   }
+  },
+  {
+   "id": "T-BLOG-003-FUNC-001",
+   "case": "yeast",
+   "kind": "normal",
+   "request": {
+    "path": "/blog/tags/yeast/"
+   },
+   "response": {
+    "status": 200,
+    "lines": [
+     "Wagtail demo bakery",
+     "The Wagtail Bakery",
+     "Toggle navigation",
+     "Breads",
+     "Locations",
+     "Blog",
+     "Gallery",
+     "Contact Us",
+     "About",
+     "Viewing all blog posts by",
+     "yeast",
+     "Tracking Wild Yeast",
+     "Yeasts, with their single-celled growth habit, can be contrasted with molds, which grow hyphae. Fungal …",
+     "Jan. 12, 2019 by Roberta Johnson",
+     "Bread and Circuses",
+     "Baking is a method of cooking food that uses prolonged dry heat, normally in an …",
+     "Feb. 14, 2019 by Olivia Ava",
+     "The Joy of (Baking) Soda",
+     "During the early years of European settlement of the Americas, settlers and some groups of …",
+     "Feb. 8, 2019 by Lightnin' Hopkins, Roberta Johnson",
+     "Copyright",
+     "The Wagtail Bakery",
+     ", 2019. All rights reserved.",
+     "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+    ]
+   }
+  },
+  {
+   "id": "T-BLOG-003-FUNC-001",
+   "case": "?tag=yeast",
+   "kind": "abnormal",
+   "request": {
+    "path": "/blog/?tag=yeast"
+   },
+   "response": {
+    "status": 200,
+    "lines": [
+     "Wagtail demo bakery Wagtail Bakeries Blog",
+     "The Wagtail Bakery",
+     "Toggle navigation",
+     "Breads",
+     "Locations",
+     "Blog",
+     "Gallery",
+     "Contact Us",
+     "About",
+     "Home",
+     "Blog",
+     "Blog",
+     "Welcome to our blog",
+     "baking",
+     "dessert",
+     "fermentation",
+     "fire",
+     "grain",
+     "sandwich",
+     "soda",
+     "yeast",
+     "The Great Icelandic Baking Show",
+     "Nordic bread culture has existed in Denmark, Finland, Norway, and Sweden from prehistoric time through …",
+     "March 21, 2019 by Lightnin' Hopkins",
+     "Desserts with Benefits",
+     "A Boston cream pie is a yellow butter cake that is filled with custard or …",
+     "Feb. 24, 2019 by Olivia Ava",
+     "Bread and Circuses",
+     "Baking is a method of cooking food that uses prolonged dry heat, normally in an …",
+     "Feb. 14, 2019 by Olivia Ava",
+     "The Joy of (Baking) Soda",
+     "During the early years of European settlement of the Americas, settlers and some groups of …",
+     "Feb. 8, 2019 by Lightnin' Hopkins, Roberta Johnson",
+     "The Greatest Thing Since Sliced Bread",
+     "Sandwich bread (also referred to as sandwich loaf) is bread that is prepared specifically to …",
+     "Feb. 2, 2019 by Roberta Johnson, Lightnin' Hopkins",
+     "Tracking Wild Yeast",
+     "Yeasts, with their single-celled growth habit, can be contrasted with molds, which grow hyphae. Fungal …",
+     "Jan. 12, 2019 by Roberta Johnson",
+     "Copyright",
+     "The Wagtail Bakery",
+     ", 2019. All rights reserved.",
+     "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+    ]
+   },
+   "note": "⚠ 쿼리 문자열 tag는 필터가 아니다. 전체 목록이 나온다"
+  },
+  {
+   "id": "T-BLOG-004-FUNC-001",
+   "case": "nonexistent",
+   "kind": "abnormal",
+   "request": {
+    "path": "/blog/tags/nonexistent/"
+   },
+   "response": {
+    "status": 302,
+    "redirect": "/blog/"
+   },
+   "note": "⚠ 없는 태그는 302로 목록에 이동한다"
+  },
+  {
+   "id": "T-BLOG-004-FUNC-001",
+   "case": "nonexistent 따라가기",
+   "kind": "abnormal",
+   "request": {
+    "path": "/blog/tags/nonexistent/",
+    "follow": true
+   },
+   "response": {
+    "status": 200,
+    "redirect_chain": [
+     [
+      "/blog/",
+      302
+     ]
+    ],
+    "lines": [
+     "Wagtail demo bakery Wagtail Bakeries Blog",
+     "The Wagtail Bakery",
+     "Toggle navigation",
+     "Breads",
+     "Locations",
+     "Blog",
+     "Gallery",
+     "Contact Us",
+     "About",
+     "There are no blog posts tagged with \"nonexistent\"",
+     "Home",
+     "Blog",
+     "Blog",
+     "Welcome to our blog",
+     "baking",
+     "dessert",
+     "fermentation",
+     "fire",
+     "grain",
+     "sandwich",
+     "soda",
+     "yeast",
+     "The Great Icelandic Baking Show",
+     "Nordic bread culture has existed in Denmark, Finland, Norway, and Sweden from prehistoric time through …",
+     "March 21, 2019 by Lightnin' Hopkins",
+     "Desserts with Benefits",
+     "A Boston cream pie is a yellow butter cake that is filled with custard or …",
+     "Feb. 24, 2019 by Olivia Ava",
+     "Bread and Circuses",
+     "Baking is a method of cooking food that uses prolonged dry heat, normally in an …",
+     "Feb. 14, 2019 by Olivia Ava",
+     "The Joy of (Baking) Soda",
+     "During the early years of European settlement of the Americas, settlers and some groups of …",
+     "Feb. 8, 2019 by Lightnin' Hopkins, Roberta Johnson",
+     "The Greatest Thing Since Sliced Bread",
+     "Sandwich bread (also referred to as sandwich loaf) is bread that is prepared specifically to …",
+     "Feb. 2, 2019 by Roberta Johnson, Lightnin' Hopkins",
+     "Tracking Wild Yeast",
+     "Yeasts, with their single-celled growth habit, can be contrasted with molds, which grow hyphae. Fungal …",
+     "Jan. 12, 2019 by Roberta Johnson",
+     "Copyright",
+     "The Wagtail Bakery",
+     ", 2019. All rights reserved.",
+     "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+    ]
+   },
+   "note": "⚠ 이동한 목록에 There are no blog posts tagged with \"nonexistent\" 메시지가 보인다"
+  }
+ ]
+}
