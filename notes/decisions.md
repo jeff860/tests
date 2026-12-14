@@ -16,3 +16,6 @@
 | D-012 | 2026-12-14 | 하네스 막을 규칙 추가: `flush` · `sqlflush` · `loaddata` · `load_initial_data` deny, `kituv … pip install … -p .venv` deny, `.venv`의 `Move-Item` · `rmdir` · `del` deny, `runserver` · `shell` ask 명시. 셸로 `tests/expected`를 쓰는 길은 막지 않는다 | 실제 DB와 원본 `.venv` 보호가 완료 조건의 전제다. 셸 규칙은 읽기까지 막고 완벽하지 않아, 최종 방어선을 C-4(`git diff --stat tests-baseline -- tests`가 비어야 함)로 둔다. 변경은 `.claude/settings.local.json`. |
 | D-013 | 2026-12-14 | 기준점 2의 태그 이름은 `tests-baseline` | 교안 예시와 같다. 업그레이드 뒤 태그는 `modernized-8.1`을 추천하고 그때 정한다. |
 | D-014 | 2026-12-14 | 폴더 규칙의 기준은 `harness/CONTRACT.md` 4절. `CLAUDE.md` 5절 표는 폴더 역할만 둔다 | 규칙은 한 곳에만 둔다. CONTRACT는 확정 뒤 에이전트가 못 고쳐 안정적이다. |
+| D-015 | 2026-12-14 | 테스트는 새 의존성 없이 Django 표준 `unittest`(+`unittest.mock`)만 쓴다 | 같은 테스트가 두 판(2.16/4.0/3.10 · 8.1/6.0/3.12)에서 수정 없이 돌아야 한다. `factory_boy` · `pytest-django` · `freezegun`은 두 판 모두의 설치가 새 변수다. Wagtail 테스트 도구도 쓰지 않는다(경로가 판마다 다르다). |
+| D-016 | 2026-12-14 | 테스트는 저장소 루트 `tests/`에 둔다 | 파일이 흩어지지 않아 `tests-baseline` 비교(C-4)가 쉽다. 교안 구조와 같다. |
+| D-017 | 2026-12-14 | 기대값은 `harness/extract_expected.py`로 원본(`.venv`, `legacy-start`)에서 추출해 `tests/expected/`에 둔다 | 재현된다. 같은 데이터 로드 · 시각 고정을 테스트와 공유해 조건이 어긋나지 않는다. |
