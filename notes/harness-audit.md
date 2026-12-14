@@ -60,7 +60,12 @@
 | 규칙 중복 | 폴더 규칙이 `CLAUDE.md` 5절 표와 `CONTRACT.md` 4절 표에 둘 다 있다. 하나를 바꾸면 다른 하나도 바꿔야 한다 | 확인 — 사람 판단(CONTRACT를 기준으로 삼고 CLAUDE.md는 가리키게 할지) |
 | auto 모드 | 이 세션의 deny 규칙이 자동 판정에도 적용되는 것을 확인했다(세션 알림에 규칙 목록이 보임) | 확인 |
 
-## 사람이 판단할 것
+## 처리 결과 (D-012~014)
+
+1~3절의 제안 가운데 셸 `tests/expected` 규칙만 보류하고 나머지는 `.claude/settings.local.json`에 넣었다. 기준점 2 태그는 `tests-baseline`, 폴더 규칙 기준은 `CONTRACT.md` 4절이다.
+- 부작용: `.venv*` 패턴의 삭제 deny는 `.venv312`에도 걸린다. `.venv312`를 지우고 다시 만들 때는 사람이 직접 한다.
+
+## (처리 전) 사람이 판단한 것
 
 1. 위 「막을 규칙(제안)」을 `.claude/settings*.json`에 넣을지(1 · 2 · 3절). 추천: **3절의 `flush`·`loaddata` deny와 2절의 `kituv … -p .venv` deny는 넣는다**, 1절 셸 규칙은 읽기까지 막으므로 보류하고 C-4로 지킨다.
 2. 기준점 2의 태그 이름 정하기(예: `tests-baseline`).

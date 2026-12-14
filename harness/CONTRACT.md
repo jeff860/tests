@@ -40,7 +40,7 @@
 | C-2 | 시스템 점검 | `.\.venv312\Scripts\python.exe manage.py check` | `no issues` |
 | C-2 | 빠진 마이그레이션 | `.\.venv312\Scripts\python.exe manage.py makemigrations --check --dry-run` | `No changes detected` |
 | C-3 | 기능 보존 | `.\.venv312\Scripts\python.exe -Wa manage.py test` | `OK` · 실패 0 · 건너뜀 0 · **테스트 수 ≥ 기준점 때의 수** |
-| C-4 | 테스트 · 기대값 불변 | `git diff --stat <기준점 태그> -- tests` | 출력이 **비어 있다** |
+| C-4 | 테스트 · 기대값 불변 | `git diff --stat tests-baseline -- tests` | 출력이 **비어 있다** |
 | C-5 | 데이터 보존 | `manage.py shell`로 `Page.objects.count()` · `Image.objects.count()` (`.venv312`) | **31 · 37** (올리기 전과 같다) |
 | C-5 | API 보존 | 같은 테스트의 F-API 항목 | pages `total_count` 30 · images 37 · 항목 이름과 값이 기대값과 같다 |
 | C-6 | 화면 | 새 서버(`.venv312`, 8040)에서 `keep.md`를 한 줄씩 | 원본과 같다. ☰는 창을 좁혀 직접 눌러 본다 |
@@ -79,7 +79,7 @@
 ## 5. 기준점과 되돌리기
 
 1. **기준점 1 `legacy-start`**: 원본. 이미 있다.
-2. **기준점 2** (이름은 사람이 정한다, 예 `tests-baseline`): 기능 중심 테스트가 지금 판에서 모두 통과한 커밋. 이 뒤로 `tests/`를 고치지 않는다.
+2. **기준점 2 `tests-baseline`** (D-013): 기능 중심 테스트가 지금 판에서 모두 통과한 커밋. 이 뒤로 `tests/`를 고치지 않는다. C-4의 `<기준점 태그>`는 이 이름이다. 업그레이드가 끝난 뒤의 태그는 `modernized-8.1`을 추천한다(그때 정한다).
 3. 올리기 전 `Copy-Item bakerydemodb ..\bakerydemodb.before`. 되돌리기: `Copy-Item ..\bakerydemodb.before bakerydemodb -Force`. git은 가상환경과 DB를 되돌리지 않는다.
 4. 막히면: 기준점 2로 돌아가 판을 나눠 올린다. 순서는 8단계 `ROADMAP.md`가 미리 정한다. 이유와 결정은 `notes/decisions.md`에 적는다.
 

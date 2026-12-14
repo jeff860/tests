@@ -80,17 +80,18 @@ bakerydemo/                    ← 저장소 맨 위 (git)
 - **백업(전역 규칙)**: 파일을 고치기 전에 `srcBU/<이름>_<yymmdd>_<hhmmss>.<확장자>`로 복사한다.
 - 비밀값(`.env` · `local.py` · 키)은 커밋하지 않는다.
 
-### 폴더 규칙 (권한 파일 `.claude/settings.json`이 이 표를 따른다)
+### 폴더 규칙
 
-| 폴더·파일 | 에이전트 권한 |
+폴더마다 고쳐도 되는지의 기준은 **`harness/CONTRACT.md` 4절**이다(한 곳에만 둔다). 권한 파일(`.claude/settings*.json`)은 그 표를 따른다. 여기에는 역할만 적는다.
+
+| 폴더·파일 | 역할 |
 |---|---|
-| `notes/` | 묻지 않고 쓴다 |
-| `tests/expected/` | **고치지 않는다**(기대값). 만들 때 한 번만 쓰고 그 뒤로 막는다 |
-| `tests/` 그 밖 | 테스트 스킬로 만들 때만 쓴다. 기준점 뒤에는 고치지 않는다 |
-| `bakerydemo/`(앱 코드) | 고칠 때마다 묻는다. 9단계에서 단계가 정한 파일만 |
-| `requirements/` · `.claude/` · `CLAUDE.md` · `harness/` | 묻고 고친다 |
-| `.venv/` · `bakerydemodb` · 태그 `legacy-start` | 건드리지 않는다. DB는 업그레이드 단계에서 백업 뒤에만 |
-| `srcBU/` | 백업 복사만 한다 |
+| `notes/` | 기록(요청 · 기능 · 차이 · 문제 · 결정 · 보고) — 에이전트가 쓴다 |
+| `tests/` · `tests/expected/` | 기능 중심 테스트 · 원본의 기대값 |
+| `bakerydemo/` | 앱 코드 |
+| `requirements/` · `.claude/` · `CLAUDE.md` · `harness/` | 의존성 · 권한과 스킬 · 규칙 · 검증 기준 |
+| `.venv/` · `.venv312/` · `bakerydemodb` | 원본 가상환경 · 목표 가상환경 · 실제 DB |
+| `srcBU/` | 수정 전 백업 |
 
 ## 6. 테스트 표준 (기능 중심)
 

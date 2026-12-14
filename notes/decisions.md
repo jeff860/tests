@@ -13,3 +13,6 @@
 | D-009 | 2026-12-14 | 낡은 JS(jQuery 1.12.4 · bootstrap.js 3.3.7)는 이번에 올리지 않는다 | 완료 조건에 없고 올리기를 막지 않는다. 변경을 판 올리기 하나로 좁혀 실패 원인을 가린다. ☰는 수동 확인(D-003). 후속 과제로 남긴다. |
 | D-010 | 2026-12-14 | 새 가상환경에는 `requirements/base.txt`만 설치한다 | 키트 lock 38개가 base.txt 기준이라 원본과 같은 조건으로 비교된다. production.txt(uwsgi 등)는 이번 목표와 무관한 실패를 섞는다. |
 | D-011 | 2026-12-14 | **커밋·태그는 사람이 한다**(교안대로). D-005를 폐기 | 사람이 정정. 권한 파일에 `git commit` · `tag` · `push` deny를 둔다. 전역 규칙의 "수정 시 항상 commit"은 이 저장소에서 이 결정이 우선한다. 백업(srcBU 복사)은 계속한다. |
+| D-012 | 2026-12-14 | 하네스 막을 규칙 추가: `flush` · `sqlflush` · `loaddata` · `load_initial_data` deny, `kituv … pip install … -p .venv` deny, `.venv`의 `Move-Item` · `rmdir` · `del` deny, `runserver` · `shell` ask 명시. 셸로 `tests/expected`를 쓰는 길은 막지 않는다 | 실제 DB와 원본 `.venv` 보호가 완료 조건의 전제다. 셸 규칙은 읽기까지 막고 완벽하지 않아, 최종 방어선을 C-4(`git diff --stat tests-baseline -- tests`가 비어야 함)로 둔다. 변경은 `.claude/settings.local.json`. |
+| D-013 | 2026-12-14 | 기준점 2의 태그 이름은 `tests-baseline` | 교안 예시와 같다. 업그레이드 뒤 태그는 `modernized-8.1`을 추천하고 그때 정한다. |
+| D-014 | 2026-12-14 | 폴더 규칙의 기준은 `harness/CONTRACT.md` 4절. `CLAUDE.md` 5절 표는 폴더 역할만 둔다 | 규칙은 한 곳에만 둔다. CONTRACT는 확정 뒤 에이전트가 못 고쳐 안정적이다. |
