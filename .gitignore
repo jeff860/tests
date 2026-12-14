@@ -26,3 +26,6 @@ node_modules/
 .claude/settings.local.json
 .ruff_cache/
 .pytest_cache/
+
+# 수정 전 백업(전역 규칙) — git 추적 안 함
+srcBU/

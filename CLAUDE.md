@@ -18,7 +18,7 @@
 - **현황**: Wagtail 공식 예제 빵집 사이트(bakerydemo, 2022-04-11 `64a1021` 원본, 태그 `legacy-start`). 유저 화면(`/` `/blog/` `/breads/` `/locations/` `/search/` `/contact-us/`)과 외부 연동 API(`/api/v2/pages/`)가 범위다. `/admin/`은 범위 밖.
 - **문제**: ① 알려진 취약점 100건 이상(Pillow 절반) ② 의존성 사슬(Wagtail 2.16이 Pillow<10, Pillow 9.5는 Py3.12 휠 없음) ③ 지원 끝난 JS(jQuery 1.12.4·bootstrap.js 3.3.7, ☰ 메뉴가 의존) ④ 테스트 0개.
 - **목표 / 완료 조건**(넷 모두 참이어야 끝):
-  1. Wagtail 8.1 · Django 6 · Python 3.12로 돈다 — `pip show`로 확인
+  1. Wagtail 8.1 · Django 6.0 · Python 3.12로 돈다 — `pip show`로 확인
   2. 유저 기능 그대로 — 기능 중심 테스트 전부 통과, 화면 동일
   3. API 응답·DB 데이터 그대로 — 같은 테스트, 페이지·이미지 수 동일
   4. 기준점과 올린 결과가 커밋됨 — `git log` · `git status`
