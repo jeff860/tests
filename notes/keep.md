@@ -18,6 +18,7 @@
   - 블로그 구역: Tracking Wild Yeast · Bread and Circuses · The Great Icelandic Baking Show · The Joy of (Baking) Soda · The Greatest Thing Since Sliced Bread · Desserts with Benefits
   - ⚠ 홈 블로그 구역의 순서가 `/blog/` 목록 순서와 다르다 (확인).
 - **F-COMMON-004** 갤러리를 연다 → 이미지 제목이 보인다 (확인): Breads 1~6 · Yeast · Bedouins · Ølandshvedebrød · Soda Bread · Sandwich Bread
+- **F-COMMON-005** 메뉴의 About(`/about/`)을 연다 → 제목 `About`, 부제 `Welcome to the Wagtail Demo Site!`, Wagtail 장점 목록과 두 학습 경로(소스 코드 · 공식 tutorial)가 보인다 (확인: 200, 본문 글자를 코드로 받음)
 
 ## BLOG
 
@@ -84,8 +85,6 @@
 - **F-DATA-001** DB의 페이지 수 → **31**(전부 live)이고 API가 보이는 30은 Root를 뺀 수다 (확인). 유형별: BlogIndexPage 1 · BlogPage 6 · BreadPage 11 · BreadsIndexPage 1 · FormPage 1 · GalleryPage 1 · HomePage 1 · LocationPage 6 · LocationsIndexPage 1 · StandardPage 1 · Page(Root) 1
 - **F-DATA-002** DB의 이미지 수 → **37** (확인). 사이트는 `127.0.0.1:8000` 하나(기본 사이트).
 
-## 범위 밖 · 사람이 정할 것
+## 결정된 것 (2026-12-14, `notes/decisions.md` D-007~010)
 
-1. 도메인 `GALLERY`를 새로 둘까(지금은 COMMON에 넣었다. `CLAUDE.md` 7절에 승인 규칙이 있다).
-2. 「About」(`/about/`) 화면 내용은 아직 안 봤다 — 필요하면 기능 한 줄을 더한다.
-3. 쓰기 동작(문의 제출 · 검색 기록)은 테스트 DB에서만 확인하는 것으로 한다.
+1. 갤러리는 새 도메인 없이 `COMMON`에 둔다. 2. `/about/`는 F-COMMON-005로 더했다. 3. 쓰기 동작(문의 제출 · 검색 기록)은 테스트 DB에서만 확인한다.
